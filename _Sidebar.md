@@ -1,1 +1,1 @@
-[Github alternatives & strategy]()
+[Github alternatives & strategy](https://github.com/gylianto/project-tech/wiki/Github-alternatives-and-strategy)
