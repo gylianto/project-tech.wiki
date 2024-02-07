@@ -9,4 +9,4 @@ Breed scala aan integraties met populaire ontwikkelingstools.
 Ondersteuning voor open source-projecten met gratis onbeperkte openbare repositories.
 Stabiliteit en betrouwbaarheid door ondersteuning van Microsoft.
 
->Ik kies voor GitHub omdat ik het platform altijd al heb gebruikt en er vertrouwd mee ben. Mijn strategie om na elke grote verandering in mijn >code een commit te maken, past goed bij de functionaliteit en workflow van GitHub.
+>Ik kies voor GitHub omdat ik het platform altijd al heb gebruikt en er vertrouwd mee ben. Mijn strategie om na elke grote verandering in mijn code een commit te maken, past goed bij de functionaliteit en workflow van GitHub.
